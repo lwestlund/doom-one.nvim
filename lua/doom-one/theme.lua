@@ -170,7 +170,7 @@ function M.setup(colors, config)
     SnacksNotifierInfo = { fg = c.blue },
     SnacksNotifierWarn = { fg = c.yellow },
     SnacksNotifierError = { fg = c.red },
-    SnacksNotifierDebug = { fg = c.grey },
+    SnacksNotifierDebug = { fg = c.gray },
     SnacksNotifierTrace = { fg = c.violet },
 
     SnacksPickerBorder = { fg = c.base5 },
