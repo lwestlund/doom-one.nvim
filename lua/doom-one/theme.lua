@@ -33,6 +33,10 @@ function M.setup(colors, config)
     Directory = { fg = c.blue },
     Title = { fg = c.magenta, bold = true },
 
+    TabLineSel = { link = "StatusLine" },
+    TabLine = { link = "StatusLineNC" },
+    TabLineFill = { link = "TabLine" },
+
     Search = { fg = c.base1, bg = c.yellow },
     IncSearch = { fg = c.base1, bg = c.orange },
     Visual = { bg = c.base4 },
