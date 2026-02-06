@@ -6,7 +6,6 @@ M.palette = {
   bg_highlight = "#2e323b",
   fg = "#bbc2cf",
   fg_gutter = "#5B6268",
-  dark5 = "#23272e",
   grey = "#3f444a",
   base0 = "#1B2229",
   base1 = "#282c34",
