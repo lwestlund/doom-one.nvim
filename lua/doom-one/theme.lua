@@ -27,12 +27,20 @@ function M.setup(colors, config)
     PmenuSel = { bg = c.blue, fg = c.base1 },
     NormalFloat = { fg = c.fg, bg = c.bg },
     FloatBorder = { fg = c.base5, bg = c.bg },
+    NonText = { fg = c.base7 },
+    MatchParen = { fg = c.orange, bg = c.bg_alt, bold = true },
+    Directory = { fg = c.blue },
+    Title = { fg = c.magenta, bold = true },
 
     Search = { fg = c.base1, bg = c.yellow },
     IncSearch = { fg = c.base1, bg = c.orange },
     Visual = { bg = c.base4 },
     ErrorMsg = { fg = c.red, bold = true },
     WarningMsg = { fg = c.yellow },
+    DiffAdd = { bg = c.diff.add, fg = c.base0 },
+    DiffChange = { bg = c.diff.change, fg = c.base0 },
+    DiffDelete = { bg = c.diff.delete, fg = c.base0 },
+    DiffText = { bg = c.blue, fg = c.base0 },
 
     -- Noice
     NoiceCmdlineIcon = { fg = c.blue },
