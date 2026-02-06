@@ -203,7 +203,7 @@ function M.setup(colors, config)
     SnacksPickerDir = { fg = c.base7 },
     SnacksPickerInput = { fg = c.fg },
     SnacksPickerList = { fg = c.fg },
-    SnacksPickerMatch = { fg = c.blue, bg = c.dark_slate_gray },
+    SnacksPickerMatch = { fg = c.blue, bg = c.darker_slate_gray },
     SnacksPickerPreview = { fg = c.fg },
 
     -- Trouble

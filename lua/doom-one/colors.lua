@@ -27,7 +27,8 @@ M.palette = {
   violet = "#a9a1e1",
   cyan = "#46D9FF",
   dark_cyan = "#5699AF",
-  dark_slate_gray = "#2C3946",
+  dark_slate_gray = "#34536C",
+  darker_slate_gray = "#2C3946",
 }
 
 function M.setup()
