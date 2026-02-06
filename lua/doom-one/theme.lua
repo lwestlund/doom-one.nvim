@@ -197,7 +197,7 @@ function M.setup(colors, config)
     SnacksDashboardDesc = { fg = c.cyan },
     SnacksDashboardIcon = { fg = c.magenta },
     SnacksDashboardKey = { fg = c.orange },
-    SnacksDashboardFooter = { fg = c.grey },
+    SnacksDashboardFooter = { fg = c.base7 },
     SnacksNotifierInfo = { fg = c.blue },
     SnacksNotifierWarn = { fg = c.yellow },
     SnacksNotifierError = { fg = c.red },
