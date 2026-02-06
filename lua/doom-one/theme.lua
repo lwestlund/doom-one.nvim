@@ -78,6 +78,11 @@ function M.setup(colors, config)
     WhichKeySeperator = { fg = c.base5 },
     WhichKeyFloat = { bg = c.bg },
 
+    -- Illuminate
+    IlluminatedWordText = { link = "LspReferenceText" },
+    IlluminatedWordRead = { link = "LspReferenceRead" },
+    IlluminatedWordWrite = { link = "LspReferenceWrite" },
+
     -- Syntax highlights
     Comment = { fg = c.base5, italic = config.styles.comments.italic },
     Constant = { fg = c.violet },
