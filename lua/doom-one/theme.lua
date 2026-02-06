@@ -60,6 +60,17 @@ function M.setup(colors, config)
     NoiceSplitBorder = { fg = c.base5, bg = c.base2 },
     NoiceVirtualText = { fg = c.base5 },
 
+    -- Blink
+    BlinkCmpMenu = { fg = c.fg, bg = c.base2 },
+    BlinkCmpMenuBorder = { fg = c.base5, bg = c.base2 },
+    BlinkCmpMenuSelection = { fg = c.base1, bg = c.blue, bold = true },
+    BlinkCmpScrollBarThumb = { bg = c.base5 },
+    BlinkCmpScrollBarGutter = { bg = c.base2 },
+    BlinkCmpLabel = { fg = c.fg },
+    BlinkCmpLabelMatch = { fg = c.blue, bold = true },
+    BlinkCmpKind = { fg = c.violet },
+    BlinkCmpDescription = { fg = c.base5 },
+
     -- Syntax highlights
     Comment = { fg = c.base5, italic = config.styles.comments.italic },
     Constant = { fg = c.violet },
