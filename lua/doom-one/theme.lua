@@ -165,8 +165,8 @@ function M.setup(colors, config)
     DiagnosticUnderlineInfo = { sp = c.blue, underline = true },
     DiagnosticUnderlineHint = { sp = c.cyan, underline = true },
     LspReferenceText = { bg = c.base2 },
-    LspReferenceRead = { bg = c.base2 },
-    LspReferenceWrite = { bg = c.base2 },
+    LspReferenceRead = { fg = c.fg, bg = c.dark_slate_gray },
+    LspReferenceWrite = { fg = c.fg, bg = c.dark_slate_gray },
     LspInfoBorder = { fg = c.base5 },
 
     -- Gitsigns
