@@ -2,6 +2,7 @@ local M = {}
 
 function M.setup(colors, config)
   local c = colors
+  local util = require("doom-one.util")
 
   local theme = {}
 
@@ -183,14 +184,30 @@ function M.setup(colors, config)
     GitSignsChangeLn = { fg = c.diff.change },
 
     -- Neogit
-    NeogitHunkHeader = { fg = c.fg, bg = c.base2 },
-    NeogitHunkHeaderHighlight = { fg = c.blue, bg = c.base2 },
-    NeogitDiffAdd = { fg = c.diff.add },
-    NeogitDiffDelete = { fg = c.diff.delete },
-    NeogitDiffContextHighlight = { bg = c.base1 },
+    NeogitHunkHeaderCursor = { fg = c.bg, bg = c.violet, bold = true }, -- Hunk header with cursor on it
+    NeogitHunkHeaderHighlight = { link = "NeogitHunkHeaderCursor" }, -- Hunk header that's selected
+    NeogitHunkHeader = { fg = c.bg, bg = util.darken(c.violet, 0.4) }, -- Other hunk headers
+    --
+    NeogitDiffAddHighlight = { fg = c.fg, bg = c.diff.add_bg }, -- Selected hunk that's an addition
+    NeogitDiffDeleteHighlight = { fg = c.fg, bg = c.diff.delete_bg }, -- Selected hunk that's a deletion
+    -- Not selected hunk
+    NeogitDiffAdd = { fg = util.darken(c.fg, 0.2), bg = c.diff.add_bg },
+    NeogitDiffDelete = { fg = util.darken(c.fg, 0.2), bg = c.diff.delete_bg },
+    -- Current cursor line
+    NeogitDiffAddCursor = { link = "NeogitDiffAddHighlight" },
+    NeogitDiffDeleteCursor = { link = "NeogitDiffDeleteHighlight" },
+    --
+    NeogitDiffContextCursor = { link = "NeogitCursorLine" },
+    NeogitDiffContextHighlight = { bg = c.bg },
+    NeogitDiffContext = { bg = c.bg_alt },
     NeogitNotificationInfo = { fg = c.blue },
     NeogitNotificationWarning = { fg = c.yellow },
     NeogitNotificationError = { fg = c.red },
+    -- Status sections
+    NeogitSectionHeader = { fg = c.blue, bold = true },
+    -- Commit view
+    NeogitCommitViewHeader = { fg = c.fg, bold = true },
+    NeogitCommitViewDescription = { fg = c.fg },
 
     -- Snacks
     SnacksDashboardHeader = { fg = c.blue },

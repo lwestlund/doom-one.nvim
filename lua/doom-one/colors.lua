@@ -38,7 +38,9 @@ function M.setup()
 
   colors.diff = {
     add = colors.green,
+    add_bg = "#002800",
     delete = colors.red,
+    delete_bg = "#3f0000",
     change = colors.orange,
   }
 
