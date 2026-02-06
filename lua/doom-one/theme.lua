@@ -71,6 +71,13 @@ function M.setup(colors, config)
     BlinkCmpKind = { fg = c.violet },
     BlinkCmpDescription = { fg = c.base5 },
 
+    -- WhichKey
+    WhichKey = { fg = c.blue },
+    WhichKeyGroup = { fg = c.magenta },
+    WhichKeyDesc = { fg = c.fg },
+    WhichKeySeperator = { fg = c.base5 },
+    WhichKeyFloat = { bg = c.bg },
+
     -- Syntax highlights
     Comment = { fg = c.base5, italic = config.styles.comments.italic },
     Constant = { fg = c.violet },
