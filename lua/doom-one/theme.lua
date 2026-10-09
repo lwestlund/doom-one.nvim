@@ -42,10 +42,11 @@ function M.setup(colors, config)
     Visual = { bg = c.base4 },
     ErrorMsg = { fg = c.red, bold = true },
     WarningMsg = { fg = c.yellow },
-    DiffAdd = { bg = c.diff.add, fg = c.base0 },
-    DiffChange = { bg = c.diff.change, fg = c.base0 },
-    DiffDelete = { bg = c.diff.delete, fg = c.base0 },
-    DiffText = { bg = c.blue, fg = c.base0 },
+    -- No fg on lines so syntax highlighting shows through
+    DiffAdd = { bg = c.diff.add_bg },
+    DiffChange = { bg = util.blend(c.blue, c.bg, 0.2) },
+    DiffDelete = { fg = util.blend(c.diff.delete, c.diff.delete_bg, 0.35), bg = c.diff.delete_bg },
+    DiffText = { fg = c.base8, bg = util.blend(c.blue, c.bg, 0.45) },
 
     -- Noice
     NoiceCmdlineIcon = { fg = c.blue },
@@ -197,6 +198,9 @@ function M.setup(colors, config)
     -- Not selected hunk
     NeogitDiffAdd = { fg = util.darken(c.fg, 0.2), bg = c.diff.add_bg },
     NeogitDiffDelete = { fg = util.darken(c.fg, 0.2), bg = c.diff.delete_bg },
+    -- Word diff: muted mid-tone bg, bright fg
+    NeogitDiffAddInline = { fg = c.base8, bg = util.blend(c.diff.add, c.diff.add_bg, 0.35) },
+    NeogitDiffDeleteInline = { fg = c.base8, bg = util.blend(c.diff.delete, c.diff.delete_bg, 0.35) },
     -- Current cursor line
     NeogitDiffAddCursor = { link = "NeogitDiffAddHighlight" },
     NeogitDiffDeleteCursor = { link = "NeogitDiffDeleteHighlight" },
